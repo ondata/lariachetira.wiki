@@ -15,6 +15,7 @@ Partecipanti: Andrea Nelson Mauro, Vincenzo Patruno, Lorenzo Perone, Giovanni Pi
 * http://www.arpa.sicilia.it/storage/#titoloinizio
 * https://dati.arpae.it/
 * http://ambienteinforma-snpa.it/?p=5470
+* c'è poi questa ricerca di @alfcrisci http://link.springer.com/article/10.1007/s11356-015-5099-x
 
 ##### prime considerazioni... #####
 (vinc)
