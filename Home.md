@@ -28,3 +28,44 @@ _In definitiva: serve l'anagrafica delle centraline della rete di monitoraggio r
 _Dopo la Puglia, avevo cominciato a fare lo stesso lavoro per il Lazio. Il problema è che come cambi arpa, cambiano le modalità di pubblicazione del dato. Arpalazio lo fa pubblicando i dati su una pagina web del sito, arpa campania genera invece dei pdf giornalieri. E così via. Quindi un gran casino.
 Ad ogni modo i dati vanno presi da chi li produce. Non ha molto senso ad esempio scrapare i dati da Moniqa, ma va fatto un lavoro di scraping sulle fonti primarie._
 
+##### API #####
+
+Tutti i dati pubblicati da ArpaPuglia vengono raccolti giornalmente e consolidati su un DB Openpuglia. L'accesso al DB è pubblico attraverso API Rest. Qui gli endpoint per l'accesso ai dati "near real time" e le istruzioni:
+
+
+**getcentraline**
+https://www.openpuglia.org/api/?q=getcentraline 
+Non ha parametri in input e restituisce le centraline della rete di monitoraggio della Regione
+
+
+
+**getdata**
+https://www.openpuglia.org/api/?q=getdata&giorni=10&comune=Bari
+giorni: numero di giorni a ritroso a partire dalla data odierna per cui si richiedono i dati
+comune: il comune richiesto
+vengono restituiti tutti gli inquinanti
+
+per filtrare per inquinante:
+https://www.openpuglia.org/api/?q=getdata&giorni=10&polluting=PM10&comune=Bari
+qui vengono restituiti tutti i dati degli ultimi 10 gg del comune di Bari per il PM10
+
+
+**getaqi**
+https://www.openpuglia.org/api/?q=getaqi&giorni=20&geo=1
+Restituisce l'indice sintetico della qualità dell'aria per centralina. Con geo=1 restituisce anche le coordinate geografiche della centralina
+
+
+# **MAPPE & Charts**
+Qui alcune visualizzazioni (i dati vengono aggiornati giornalmente)
+
+PM10 ultimi 365gg
+https://www.openpuglia.org/monitoraggio/aria/pm10_anno.html
+
+PM2.5 ultimi 365gg
+https://www.openpuglia.org/monitoraggio/aria/pm2.5_anno.html
+
+Focus su Taranto
+https://www.openpuglia.org/monitoraggio/aria/taranto.html
+
+Mappa dell'indice della qualità dell'aria
+https://www.openpuglia.org/monitoraggio/aria/aqimap.php
