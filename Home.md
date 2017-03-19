@@ -69,3 +69,7 @@ https://www.openpuglia.org/monitoraggio/aria/taranto.html
 
 Mappa dell'indice della qualità dell'aria
 https://www.openpuglia.org/monitoraggio/aria/aqimap.php
+
+# LOD
+10 anni di dati orari giornalieri di tutte le centraline sono qui in Linked Open Data
+http://lod.openpuglia.org/
