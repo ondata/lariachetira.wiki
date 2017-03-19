@@ -28,7 +28,7 @@ _In definitiva: serve l'anagrafica delle centraline della rete di monitoraggio r
 _Dopo la Puglia, avevo cominciato a fare lo stesso lavoro per il Lazio. Il problema è che come cambi arpa, cambiano le modalità di pubblicazione del dato. Arpalazio lo fa pubblicando i dati su una pagina web del sito, arpa campania genera invece dei pdf giornalieri. E così via. Quindi un gran casino.
 Ad ogni modo i dati vanno presi da chi li produce. Non ha molto senso ad esempio scrapare i dati da Moniqa, ma va fatto un lavoro di scraping sulle fonti primarie._
 
-##### API #####
+# API 
 
 Tutti i dati pubblicati da ArpaPuglia vengono raccolti giornalmente e consolidati su un DB Openpuglia. L'accesso al DB è pubblico attraverso API Rest. Qui gli endpoint per l'accesso ai dati "near real time" e le istruzioni:
 
