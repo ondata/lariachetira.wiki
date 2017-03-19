@@ -7,6 +7,8 @@ Partecipanti: Andrea Nelson Mauro, Vincenzo Patruno, Lorenzo Perone, Giovanni Pi
 
 ##### Fonti e risorse #####
 
+territorio | risorsa
+--|--
 lombardia | http://opendatalombardia.github.io/lariachetira
 puglia | http://www.vincenzopatruno.org/openpuglia/pm10_anno.html
 sicilia| http://www.gpirrotta.tk/arpa/
