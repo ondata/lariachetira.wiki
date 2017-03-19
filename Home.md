@@ -7,15 +7,15 @@ Partecipanti: Andrea Nelson Mauro, Vincenzo Patruno, Lorenzo Perone, Giovanni Pi
 
 ##### Fonti e risorse #####
 
-* http://opendatalombardia.github.io/lariachetira
-* http://www.vincenzopatruno.org/openpuglia/pm10_anno.html
-* http://www.gpirrotta.tk/arpa/
-* http://arcipelagoareac.it/CSV/
-* http://www.sistemapiemonte.it/ambiente/srqa/consultadati.shtml
-* http://www.arpa.sicilia.it/storage/#titoloinizio
-* https://dati.arpae.it/
-* http://ambienteinforma-snpa.it/?p=5470
-* c'è poi questa ricerca di @alfcrisci http://link.springer.com/article/10.1007/s11356-015-5099-x
+lombardia | http://opendatalombardia.github.io/lariachetira
+puglia | http://www.vincenzopatruno.org/openpuglia/pm10_anno.html
+sicilia| http://www.gpirrotta.tk/arpa/
+lombardia | http://arcipelagoareac.it/CSV/
+piemonte | http://www.sistemapiemonte.it/ambiente/srqa/consultadati.shtml
+sicilia | http://www.arpa.sicilia.it/storage/#titoloinizio
+emilia-romagna | https://dati.arpae.it/
+elenco fonti | http://ambienteinforma-snpa.it/?p=5470
+italia | ricerca di @alfcrisci http://link.springer.com/article/10.1007/s11356-015-5099-x
 
 ##### prime considerazioni... #####
 (vinc)
